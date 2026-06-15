@@ -1,0 +1,8 @@
+node_modules/
+dist/
+mailbox.json
+*.lock
+*.tmp.*
+_t.json*
+_test_*
+.claude-crosstalk/
